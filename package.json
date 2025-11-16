@@ -1,0 +1,28 @@
+{
+  "name": "1_typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Basic TypeScript learning playground with ready-to-run lesson modules.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc --pretty",
+    "typecheck": "tsc --noEmit --pretty",
+    "start": "node dist/index.js",
+    "clean": "node -e \"fs.rmSync('dist',{recursive:true,force:true});\""
+  },
+  "keywords": [
+    "typescript",
+    "learning",
+    "basics"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
